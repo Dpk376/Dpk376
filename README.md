@@ -1,16 +1,16 @@
 <!-- PREMIUM HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,30:1a1a2e,60:162447,100:1F4068&height=220&section=header&text=Deepak%20Kumar%20S%20S&fontColor=F6C517&fontSize=52&fontAlignY=40&desc=SDE-2%20%40%20Flipkart%20%7C%20Backend%20Engineer%20%7C%20Distributed%20Systems&descAlignY=62&descSize=17&animation=fadeIn&stroke=F6C517&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F1419,35:131921,70:232F3E,100:37475A&height=220&section=header&text=Deepak%20Kumar%20S%20S&fontColor=FF9900&fontSize=52&fontAlignY=40&desc=SDE-2%20%40%20Amazon%20%28AWS%29%20%7C%20Backend%20Engineer%20%7C%20Distributed%20Systems&descAlignY=62&descSize=17&animation=fadeIn&stroke=FF9900&strokeWidth=1" width="100%" />
 
 <!-- ANIMATED TYPING -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=F6C517&center=true&vCenter=true&multiline=false&width=800&height=50&lines=SDE-2+%40+Flipkart+%F0%9F%9B%92+%7C+Backend+Engineer;20M+trade+events%2Fday+%E2%86%92+ASX+CHESS+Replacement;Apache+Fineract+%7C+Spring+AI+%7C+Kafka+Contributor;Java+21+%7C+Spring+Boot+%7C+Kafka+%7C+PostgreSQL+%7C+Redis;Building+reliable+systems+at+production+scale+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=FF9900&center=true&vCenter=true&multiline=false&width=800&height=50&lines=SDE-2+%40+Amazon+%28AWS%29+%E2%98%81%EF%B8%8F+%7C+Backend+Engineer;20M+trade+events%2Fday+%E2%86%92+ASX+CHESS+Replacement;Apache+Fineract+%7C+Spring+AI+%7C+Kafka+Contributor;Java+21+%7C+AWS+%7C+Spring+Boot+%7C+Kafka+%7C+PostgreSQL;Customer-obsessed+distributed+systems+at+scale+%E2%9A%A1" alt="Typing SVG" />
 
 <br/>
 
-<!-- FLIPKART BADGE - HERO -->
-<a href="https://www.flipkart.com">
-  <img src="https://img.shields.io/badge/-%F0%9F%9B%92%20SDE--2%20%40%20FLIPKART-F6C517?style=for-the-badge&labelColor=2874F0&color=F6C517&logoColor=white" height="36"/>
+<!-- AMAZON & AWS BADGE - HERO -->
+<a href="https://aws.amazon.com">
+  <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20SDE--2%20%40-AMAZON%20%C2%B7%20AWS-FF9900?style=for-the-badge&labelColor=232F3E" height="36"/>
 </a>
 
 <br/><br/>
@@ -23,14 +23,14 @@
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://dpk-portfolio-chi.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=F6C517" />
+  <img src="https://img.shields.io/badge/Portfolio-131921?style=for-the-badge&logo=vercel&logoColor=FF9900" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=Dpk376&style=for-the-badge&color=F6C517&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Dpk376&style=for-the-badge&color=FF9900&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
 <!-- ANIMATED SKILL ICONS -->
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,redis,docker,kubernetes,aws,azure,git&theme=dark&perline=10" />
+<img src="https://skillicons.dev/icons?i=aws,java,spring,kafka,postgres,dynamodb,redis,docker,kubernetes,git&theme=dark&perline=10" />
 
 </div>
 
@@ -39,7 +39,8 @@
 <!-- ABOUT ME -->
 ### 👨‍💻 About Me
 
-- <img src="https://raw.githubusercontent.com/Dpk376/Dpk376/main/flipkart.png" width="16" style="vertical-align:middle"/> &nbsp;**SDE-2 at Flipkart** - Backend engineer at one of India's largest e-commerce and supply chain platforms
+- ☁️ **SDE-2 at Amazon (AWS)** - Building resilient, cloud-scale distributed backend systems at Amazon Web Services
+- <img src="https://raw.githubusercontent.com/Dpk376/Dpk376/main/flipkart.png" width="16" style="vertical-align:middle"/> &nbsp;**Previously SDE-2 @ Flipkart** - Backend engineer at one of India's largest e-commerce and supply chain platforms
 - 🏢 **Previously @ TCS** - Core engineer on ASX CHESS Replacement, Australia's national financial market clearing infrastructure
 - ⚡ Personally owned **4 production microservices** processing **20 million trade settlement events/day** with exactly-once delivery guarantees
 - 🔐 Built **Quartz Gateway** - SAML 2.0 SSO (ForgeRock) + SCIM 2.0 (SailPoint) + TLS/mTLS on AWS ALB · 58+ releases · 23+ environments
@@ -53,7 +54,7 @@
 
 <!-- IMPACT METRICS - ANIMATED SVG HEADER -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,100:162447&height=3&width=100%25" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:131921,50:FF9900,100:131921&height=3&width=100%25" width="100%"/>
 </div>
 
 ### 📈 Production Impact - ASX CHESS Replacement @ TCS
@@ -165,22 +166,22 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Dpk376&show_icons=true&hide_border=true&count_private=true&cache_seconds=1800&title_color=F6C517&icon_color=F6C517&text_color=E8D9C4&bg_color=0d1117&rank_icon=github&show=reviews,discussions_started,prs_merged,prs_merged_percentage" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Dpk376&show_icons=true&hide_border=true&count_private=true&cache_seconds=1800&title_color=FF9900&icon_color=FF9900&text_color=EAEDED&bg_color=131921&rank_icon=github&show=reviews,discussions_started,prs_merged,prs_merged_percentage" />
 &nbsp;&nbsp;
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dpk376&layout=compact&hide_border=true&cache_seconds=1800&title_color=F6C517&text_color=E8D9C4&bg_color=0d1117&langs_count=8&hide=html,css,scss" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dpk376&layout=compact&hide_border=true&cache_seconds=1800&title_color=FF9900&text_color=EAEDED&bg_color=131921&langs_count=8&hide=html,css,scss" />
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Dpk376&hide_border=true&background=0d1117&ring=F6C517&fire=F6C517&currStreakLabel=F6C517&currStreakNum=FFFFFF&sideLabels=E8D9C4&sideNums=FFFFFF&dates=888888&stroke=F6C517" />
+<img src="https://streak-stats.demolab.com?user=Dpk376&hide_border=true&background=131921&ring=FF9900&fire=FF9900&currStreakLabel=FF9900&currStreakNum=FFFFFF&sideLabels=EAEDED&sideNums=FFFFFF&dates=AAB7B8&stroke=FF9900" />
 
 </div>
 
 <!-- CONTRIBUTION GRAPH -->
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dpk376&hide_border=true&area=true&bg_color=0d1117&color=F6C517&line=F6C517&point=FFFFFF&area_color=1F4068&title_color=F6C517&custom_title=Contribution%20Graph" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dpk376&hide_border=true&area=true&bg_color=131921&color=FF9900&line=FF9900&point=FFFFFF&area_color=232F3E&title_color=FF9900&custom_title=Contribution%20Graph" width="95%" />
 
 </div>
 
@@ -221,9 +222,9 @@
 
 <div align="center">
 
-![AWS](https://img.shields.io/badge/AWS_Solutions_Architect-Associate-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_Solutions_Architect-Associate-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=232F3E)
 ![Azure](https://img.shields.io/badge/Azure_Developer-AZ--204-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-Certified-181717?style=for-the-badge&logo=github&logoColor=F6C517)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-Certified-131921?style=for-the-badge&logo=github&logoColor=FF9900)
 
 </div>
 
@@ -245,4 +246,4 @@ Proof-of-concept for a creator economy platform on Ethereum with IPFS storage, P
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1F4068,50:162447,100:0d1117&height=140&section=footer&reversal=true&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:37475A,30:232F3E,65:131921,100:0F1419&height=140&section=footer&reversal=true&animation=fadeIn" width="100%" />
